@@ -8,8 +8,7 @@ window.CONTENT = {
   heroLine: "The world got a little brighter on this day. So did I.",
 
   targetISO: "2026-12-12T20:00:00+02:00", // 8 pm, Cairo
-  // She opens the link on the 12th, so "tonight" is right for her.
-  countdownTitle: "Until tonight at 8",
+  countdownTitle: "", // a heading above the countdown; empty shows none
   countdownDone: "Today's the day",
 
   storyTitle: "Our story",
@@ -26,29 +25,29 @@ window.CONTENT = {
   reasonsProgress: "{n} of 12 turned over",
   reasonsDone: "Twelve was never going to be enough. I would need a lifetime.",
   reasons: [
-    "Your laugh, the real one, that makes everyone around you laugh too.",
-    "You turn ordinary days into ones worth remembering.",
-    "You listen, really listen, even when I am not making much sense.",
-    "Your kindness, to me, to your family, and to people who will never know your name.",
-    "Home stopped being a place. It became you.",
-    "You believe in me on the days I forget to.",
-    "Your smile when you are trying very hard not to smile.",
-    "You notice the little things nobody else does.",
-    "You make me want to be a better person, without ever asking me to.",
-    "Your strength, even on the days you do not feel strong.",
-    "Every conversation with you ends too soon.",
-    "Because you are you, and there is no one I would rather spend every 12/12 with.",
+    "Your laugh. I could listen to it all day",
+    "You make a normal day feel like a good one",
+    "You actually listen to me, even when I keep going on and on",
+    "Your heart. You are so kind to people",
+    "I feel at home when I'm with you",
+    "You believe in me, even when I don't",
+    "That smile you do when you try not to smile",
+    "You remember the small things",
+    "You make me want to be better",
+    "You're stronger than you think",
+    "I can talk to you for hours and still not want to hang up",
+    "Because you're you. Simple as that",
   ],
 
   surprise: {
     button: "Tap to open your surprise",
     title: "For you, Dana",
-    message: "Happy birthday, my love.\n\nI wanted to make you something you could keep, so here it is: a little corner of the internet that belongs only to you.\n\nThank you for every laugh, every late-night talk, and every ordinary day you made special just by being in it.\n\nI hope this year gives you everything you give to everyone else, and more.\n\nI love you, today and every day after.",
+    message: "Happy birthday, my love.\n\nI wanted to make you something you could keep, so here it is: a little corner of the internet that belongs only to you.\n\nThank you for every laugh, every late-night talk, and every ordinary day you made special just by being in it.\n\nI hope this year gives you everything you give to everyone else, and more.\n\nI love you, today and every day after.\n\nBahbek ♥︎",
     close: "Close",
   },
 
   footer: "Always yours",
 
-  // Optional song: put an MP3 in this folder and write its name, e.g. "song.mp3".
-  music: "",
+  // A music-box "Happy Birthday". To use another song, put an MP3 in this folder and write its name.
+  music: "birthday.m4a",
 };

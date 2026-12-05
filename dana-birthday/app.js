@@ -33,7 +33,7 @@
     const t = timeLeft(target, Date.now());
     const done = preview || t.done;
     $('.clock').hidden = done;
-    $('#countdown h2').hidden = done;
+    $('#countdown h2').hidden = done || !C.countdownTitle;
     $('.done').hidden = !done;
     document.querySelectorAll('[data-unit]').forEach((b) => {
       b.textContent = String(t[b.dataset.unit]).padStart(2, '0');
