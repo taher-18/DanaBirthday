@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f7dcd8">
+  <meta property="og:title" content="A little something for you">
+  <meta property="og:description" content="Open me">
+  <meta property="og:image" content="https://taher-18.github.io/DanaBirthday/dana-birthday/cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Happy Birthday</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='28' fill='%238e1f3f'>&#9829;</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <noscript>Please turn on JavaScript to see this page.</noscript>
+  <main>
+    <section id="hero">
+      <div class="sky" aria-hidden="true"></div>
+      <p class="date"></p>
+      <h1><span class="greet" data-text="heroTitle"></span> <span class="name" data-text="name"></span></h1>
+      <svg class="flourish" viewBox="0 0 240 24" aria-hidden="true"><path pathLength="1" d="M4 14 C 60 2, 90 26, 120 12 S 190 2, 236 14"/></svg>
+      <p class="lead" data-text="heroLine"></p>
+      <a class="cue" href="#countdown" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <section id="countdown">
+      <h2 data-text="countdownTitle"></h2>
+      <div class="clock" role="timer">
+        <div><b data-unit="days"></b><span>days</span></div>
+        <div><b data-unit="hours"></b><span>hours</span></div>
+        <div><b data-unit="minutes"></b><span>minutes</span></div>
+        <div><b data-unit="seconds"></b><span>seconds</span></div>
+      </div>
+      <p class="done" data-text="countdownDone" hidden></p>
+    </section>
+
+    <section id="story">
+      <h2 data-text="storyTitle"></h2>
+      <ol class="timeline"></ol>
+    </section>
+
+    <section id="reasons">
+      <h2 data-text="reasonsTitle"></h2>
+      <p class="hint" data-text="reasonsHint"></p>
+      <div class="cards"></div>
+      <p class="tally" aria-live="polite"></p>
+    </section>
+
+    <section id="surprise">
+      <button class="envelope" type="button">
+        <span class="env" aria-hidden="true"><span class="paper"></span><span class="flap"></span><span class="wax">&#9829;&#xFE0E;</span></span>
+        <span data-text="surprise.button"></span>
+      </button>
+    </section>
+  </main>
+
+  <footer id="footer"><p data-text="footer"></p></footer>
+
+  <canvas class="party" aria-hidden="true"></canvas>
+
+  <dialog class="reveal" aria-labelledby="reveal-title">
+    <canvas aria-hidden="true"></canvas>
+    <div class="letter">
+      <h2 id="reveal-title" tabindex="-1" autofocus data-text="surprise.title"></h2>
+      <p data-text="surprise.message"></p>
+      <button class="close" type="button" data-text="surprise.close"></button>
+    </div>
+  </dialog>
+
+  <button class="music" type="button" aria-pressed="false" hidden>&#9834; Play music</button>
+
+  <script src="content.js"></script>
+  <script src="countdown.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

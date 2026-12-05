@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7c9c4"/><stop offset=".55" stop-color="#f6d9a9"/><stop offset="1" stop-color="#e9a98f"/></linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c96a7c"/><stop offset="1" stop-color="#8e1f3f"/></linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#sky)"/>
+  <circle cx="400" cy="600" r="150" fill="#fff3d6" opacity=".9"/>
+  <rect y="600" width="800" height="400" fill="url(#sea)"/>
+  <g stroke="#f6d9a9" stroke-width="6" stroke-linecap="round" opacity=".7">
+    <line x1="300" y1="650" x2="500" y2="650"/><line x1="330" y1="700" x2="470" y2="700"/><line x1="360" y1="750" x2="440" y2="750"/><line x1="380" y1="800" x2="420" y2="800"/>
+  </g>
+  <g fill="none" stroke="#8e1f3f" stroke-width="5" stroke-linecap="round" opacity=".6">
+    <path d="M190 260 q15 -15 30 0 q15 -15 30 0"/><path d="M560 200 q12 -12 24 0 q12 -12 24 0"/>
+  </g>
+</svg>
