@@ -61,7 +61,8 @@
     img.onerror = () => img.replaceWith(missing());
     if (m.photo) img.src = `photos/${encodeURIComponent(m.photo)}`;
     frame.append(m.photo ? img : missing(), el('figcaption', '', m.caption));
-    item.append(el('time', '', m.date), frame);
+    if (m.date) item.append(el('time', '', m.date));
+    item.append(frame);
     $('.timeline').append(item);
     if (fade) { frame.classList.add('waiting'); fade.observe(frame); }
   });
@@ -179,7 +180,7 @@
     envelope.classList.remove('open');
   };
 
-  // Music: never autoplays.
+  // Music. Phones only allow sound after a tap, so an opening screen collects that tap.
   if (C.music) {
     const button = $('.music');
     const audio = new Audio();
@@ -191,6 +192,14 @@
       button.setAttribute('aria-pressed', String(!audio.paused));
     };
     audio.onplay = audio.onpause = label;
+    const cover = $('.cover');
+    cover.hidden = false;
+    document.body.classList.add('covered');
+    cover.onclick = () => {
+      audio.play().catch(label);
+      cover.remove();
+      document.body.classList.remove('covered');
+    };
     button.onclick = () => (audio.paused ? audio.play().catch(label) : audio.pause());
     audio.src = C.music;
     // iPhone loads no audio before a tap, so ask the server whether the file exists.

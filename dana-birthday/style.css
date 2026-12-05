@@ -20,6 +20,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
 button:focus-visible, a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 #reveal-title:focus { outline: none; }
 
+/* Opening screen */
+.cover { position: fixed; inset: 0; z-index: 10; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 1.5rem; width: 100%; border: 0; background: radial-gradient(circle at 50% 40%, var(--cream), var(--blush) 75%); font: 1.6rem var(--serif); color: var(--rose); }
+.cover .wax { width: 6rem; height: 6rem; font-size: 2.75rem; animation: beat 1.8s ease-in-out infinite; }
+@keyframes beat { 50% { scale: 1.09; } }
+.covered { overflow: hidden; }
+.covered #hero * { animation-play-state: paused !important; }
+
 /* Hero: one orchestrated entrance, her name written out in script */
 #hero { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; justify-content: center; align-items: center; background: radial-gradient(circle at 50% 40%, var(--cream), var(--blush) 75%); overflow: hidden; }
 .sky { position: absolute; inset: 0; pointer-events: none; }
@@ -53,13 +60,16 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--gold); outline-
 .timeline { list-style: none; max-width: 26rem; margin: auto; position: relative; padding-left: 1.5rem; text-align: left; }
 .timeline::before { content: ""; position: absolute; left: .25rem; top: .5rem; bottom: 0; border-left: 2px dashed var(--gold); }
 .timeline li { position: relative; margin-bottom: 3rem; }
+.timeline li > figure:first-child { margin-top: .75rem; }
 .timeline li::before { content: "\2665\FE0E"; position: absolute; left: -1.72rem; color: var(--rose); background: var(--blush); line-height: 1.5; }
 time { display: block; margin-bottom: .9rem; font: italic 1.05rem var(--serif); color: var(--gold); letter-spacing: .04em; }
 figure { position: relative; background: #fff; padding: .75rem .75rem 1rem; box-shadow: 0 10px 24px rgb(142 31 63 / .18); rotate: -1.5deg; transition: opacity .9s, translate .9s; }
 li:nth-child(even) figure { rotate: 1.5deg; }
 figure::before { content: ""; position: absolute; top: -.7rem; left: 50%; z-index: 1; width: 5rem; height: 1.4rem; translate: -50% 0; rotate: -3deg; background: rgb(181 138 53 / .45); }
 li:nth-child(even) figure::before { rotate: 4deg; background: rgb(217 102 127 / .4); }
-figure img, .missing { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; transition: filter 3s ease-out; }
+figure img { aspect-ratio: auto 4 / 5; } /* show each photo uncropped */
+.missing { aspect-ratio: 4 / 5; }
+figure img, .missing { display: block; width: 100%; object-fit: cover; transition: filter 3s ease-out; }
 .missing { display: grid; place-content: center; padding: 1rem; text-align: center; background: var(--cream); border: 2px dashed var(--gold); }
 figure.waiting { opacity: 0; translate: 0 1.5rem; }
 figure.waiting.seen { opacity: 1; translate: 0 0; }

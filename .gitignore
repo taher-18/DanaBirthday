@@ -2,3 +2,7 @@
 .claude/
 # Private notes, kept on this Mac only
 dana-birthday/README.md
+# Original photos stay on this Mac (they can contain location data); only the cleaned copies are published
+dana-birthday/photos/*
+!dana-birthday/photos/story-*.jpg
+!dana-birthday/photos/demo-*.svg

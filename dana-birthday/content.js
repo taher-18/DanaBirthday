@@ -4,6 +4,7 @@
 // To start a new line inside the final message, write \n
 window.CONTENT = {
   name: "Dana",
+  openText: "Tap to open your gift", // the first screen; her tap also starts the music
   heroTitle: "Happy Birthday,",
   heroLine: "The world got a little brighter on this day. So did I.",
 
@@ -12,12 +13,13 @@ window.CONTENT = {
   countdownDone: "Today's the day",
 
   storyTitle: "Our story",
-  // Put each photo in the photos folder and write its exact file name, e.g. photo: "beach.jpg"
+  // To add a photo: put a JPG in the photos folder, named story-5.jpg and so on, and add a line.
+  // Write a date between the quotes if you want one shown, e.g. date: "8 September 2026"
   memories: [
-    // The demo-*.svg pictures are samples: swap them for your own photos.
-    { photo: "demo-1.svg", date: "[EDIT ME] date", caption: "Where it all began" },
-    { photo: "demo-2.svg", date: "[EDIT ME] date", caption: "One of my favourite nights with you" },
-    { photo: "demo-3.svg", date: "[EDIT ME] date", caption: "And every day since" },
+    { photo: "story-1.jpg", date: "", caption: "Where it all began" },
+    { photo: "story-2.jpg", date: "", caption: "All dressed up, next to my favourite person" },
+    { photo: "story-3.jpg", date: "", caption: "Nights like this with you" },
+    { photo: "story-4.jpg", date: "", caption: "So proud of you" },
   ],
 
   reasonsTitle: "12 reasons I love you",
