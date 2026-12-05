@@ -192,6 +192,19 @@
       button.setAttribute('aria-pressed', String(!audio.paused));
     };
     audio.onplay = audio.onpause = label;
+    // Phones keep audio going after you leave the page, so stop it, and carry on when she returns.
+    let resume = false;
+    const leave = () => {
+      if (audio.paused) return;
+      resume = true;
+      audio.pause();
+    };
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) return leave();
+      if (resume) audio.play().catch(label);
+      resume = false;
+    });
+    addEventListener('pagehide', leave);
     const cover = $('.cover');
     cover.hidden = false;
     document.body.classList.add('covered');
