@@ -13,8 +13,6 @@
   document.querySelectorAll('[data-text]').forEach((node) => {
     node.textContent = node.dataset.text.split('.').reduce((o, k) => o[k], C);
   });
-  // Day and month of the big night, e.g. "12 ♥ 12"
-  $('.date').textContent = `${+C.targetISO.slice(8, 10)} ♥︎ ${+C.targetISO.slice(5, 7)}`;
 
   // Floating hearts
   if (!calm) {
@@ -25,23 +23,6 @@
       $('.sky').append(h);
     }
   }
-
-  // Countdown. ?preview=1 shows the finished state.
-  const preview = new URLSearchParams(location.search).get('preview') === '1';
-  const target = Date.parse(C.targetISO);
-  const tick = () => {
-    const t = timeLeft(target, Date.now());
-    const done = preview || t.done;
-    $('.clock').hidden = done;
-    $('#countdown h2').hidden = done || !C.countdownTitle;
-    $('.done').hidden = !done;
-    document.querySelectorAll('[data-unit]').forEach((b) => {
-      b.textContent = String(t[b.dataset.unit]).padStart(2, '0');
-    });
-    if (done) clearInterval(timer);
-  };
-  const timer = setInterval(tick, 1000);
-  tick();
 
   // Timeline: each polaroid "develops" as it scrolls into view.
   const fade = !calm && 'IntersectionObserver' in window &&

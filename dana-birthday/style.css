@@ -48,13 +48,6 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--gold); outline-
 @keyframes drop { from { top: 0; opacity: 0; } 30% { opacity: 1; } to { top: 100%; opacity: 0; } }
 @keyframes float { 10%, 80% { opacity: .35; } to { transform: translateY(-110vh) rotate(25deg); } }
 
-/* Countdown */
-.clock { display: grid; grid-template-columns: repeat(4, 1fr); max-width: 30rem; margin: auto; }
-.clock div + div { border-left: 1px solid var(--gold); }
-.clock b { display: block; font: 400 2.5rem/1.1 var(--serif); color: var(--rose); font-variant-numeric: tabular-nums; }
-.clock span { font-size: .8rem; }
-.done { font: 2.75rem/1.2 var(--serif); color: var(--rose); }
-
 /* Our story: taped polaroids that develop on scroll */
 #story { background: var(--blush); }
 .timeline { list-style: none; max-width: 26rem; margin: auto; position: relative; padding-left: 1.5rem; text-align: left; }

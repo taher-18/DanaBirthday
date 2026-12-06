@@ -22,22 +22,11 @@
   <main>
     <section id="hero">
       <div class="sky" aria-hidden="true"></div>
-      <p class="date"></p>
+      <p class="date" data-text="heroDate"></p>
       <h1><span class="greet" data-text="heroTitle"></span> <span class="name" data-text="name"></span></h1>
       <svg class="flourish" viewBox="0 0 240 24" aria-hidden="true"><path pathLength="1" d="M4 14 C 60 2, 90 26, 120 12 S 190 2, 236 14"/></svg>
       <p class="lead" data-text="heroLine"></p>
-      <a class="cue" href="#countdown" aria-label="Scroll down"><span></span></a>
-    </section>
-
-    <section id="countdown">
-      <h2 data-text="countdownTitle"></h2>
-      <div class="clock" role="timer">
-        <div><b data-unit="days"></b><span>days</span></div>
-        <div><b data-unit="hours"></b><span>hours</span></div>
-        <div><b data-unit="minutes"></b><span>minutes</span></div>
-        <div><b data-unit="seconds"></b><span>seconds</span></div>
-      </div>
-      <p class="done" data-text="countdownDone" hidden></p>
+      <a class="cue" href="#story" aria-label="Scroll down"><span></span></a>
     </section>
 
     <section id="story">
@@ -76,7 +65,6 @@
   <button class="music" type="button" aria-pressed="false" hidden>&#9834; Play music</button>
 
   <script src="content.js"></script>
-  <script src="countdown.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

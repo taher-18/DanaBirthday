@@ -6,11 +6,8 @@ window.CONTENT = {
   name: "Dana",
   openText: "Tap to open your gift", // the first screen; her tap also starts the music
   heroTitle: "Happy Birthday,",
+  heroDate: "12 ♥︎ 12", // small line above the title
   heroLine: "The world got a little brighter on this day. So did I.",
-
-  targetISO: "2026-12-12T20:00:00+02:00", // 8 pm, Cairo
-  countdownTitle: "", // a heading above the countdown; empty shows none
-  countdownDone: "Today's the day",
 
   storyTitle: "Our story",
   // To add a photo: put a JPG in the photos folder, named story-5.jpg and so on, and add a line.
